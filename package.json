@@ -1,0 +1,11 @@
+{
+  "name": "accent-explorer",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/viewer.js --bundle --minify --target=es2020 --legal-comments=linked --outfile=assets/viewer.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "three": "^0.180.0"
+  }
+}
